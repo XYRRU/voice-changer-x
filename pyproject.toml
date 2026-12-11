@@ -1,7 +1,7 @@
 [project]
 name = "voice-changer-x"
 version = "0.1.0"
-description = "Lightweight real-time voice changer for Discord and games"
+description = "Lightweight real-time voice changer"
 readme = "README.md"
 authors = [
     { name = "XYRRU" }
@@ -20,3 +20,8 @@ voice-changer-x = "voice_changer_x:main"
 [build-system]
 requires = ["uv_build>=0.13.14,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]
