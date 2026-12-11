@@ -10,7 +10,7 @@ import sounddevice as sd
 
 CABLE = "CABLE Input (VB-Audio Virtual Cable), Windows WASAPI"
 BEATRICE = r"C:\Program Files\Common Files\VST3\beatrice_2.0.0-rc.3\beatrice_2.0.0-rc.3.vst3\Contents\x86_64-win\beatrice_2.0.0-rc.3.vst3"
-SETTINGS = Path.home() / "voicechanger-beatrice.bin"
+SETTINGS = Path.home() / "voice-changer-x-beatrice.bin"
 LOGO = Path(__file__).with_name("logo.png")
 ICON = Path(__file__).with_name("logo.ico")
 

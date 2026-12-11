@@ -1,5 +1,5 @@
 [project]
-name = "voicechanger"
+name = "voice-changer-x"
 version = "0.1.0"
 description = "Lightweight real-time voice changer for Discord and games"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-voicechanger = "voicechanger:main"
+voice-changer-x = "voice_changer_x:main"
 
 [build-system]
 requires = ["uv_build>=0.13.14,<0.14.0"]
