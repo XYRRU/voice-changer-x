@@ -1,10 +1,19 @@
-from pedalboard.io import AudioStream
+import sounddevice as sd
 
-MIC = "Microphone (Realtek(R) Audio)"
-CABLE = "CABLE Input (VB-Audio Virtual Cable)"
+MIC = "Microphone (Realtek(R) Audio), Windows WASAPI"
+CABLE = "CABLE Input (VB-Audio Virtual Cable), Windows WASAPI"
+
+
+def passthrough(indata, outdata, frames, time, status):
+    outdata[:] = indata
 
 
 def main() -> None:
-    stream = AudioStream(MIC, CABLE, sample_rate=48000)
-    print("Voice changer running. Press Ctrl+C to stop.")
-    stream.run()
+    with sd.Stream(
+        device=(MIC, CABLE),
+        samplerate=48000,
+        channels=2,
+        latency="low",
+        callback=passthrough,
+    ):
+        input("Voice changer running. Press Enter to stop.")
