@@ -24,12 +24,12 @@ If something is missing, Voice Changer X tells you what and links to it.
 ## Use
 
 1. Open **Voice Changer X**.
-2. Click **SWITCH VOICE**. In Beatrice's window, load the voice model that came with Beatrice (it is in Beatrice's folder) and pick a voice. Close the window with **Alt+F4**. Your choice is saved.
+2. Click **SWITCH VOICE**. In Beatrice's window, click **MODEL** at the top and open `beatrice_paraphernalia_jvs.toml`, in the `beatrice_paraphernalia_jvs` folder that came with Beatrice. Pick a voice under **VOICE**. Close the window with **Alt+F4**. Your choice is saved.
 3. Click **RUN**. The status turns **ACTIVE**.
 4. In the app where you want the changed voice, choose **CABLE Output (VB-Audio Virtual Cable)** as the microphone.
 5. Click **STOP** to turn it off.
 
-Follow the terms of Beatrice and of the voice model you use.
+Other Beatrice 2 models work the same way: in step 2, open the model's `.toml` file. Follow the terms of Beatrice and of the voice model you use.
 
 ## Build from source
 
