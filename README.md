@@ -24,12 +24,16 @@ If something is missing, Voice Changer X tells you what and links to it.
 ## Use
 
 1. Open **Voice Changer X**.
-2. Click **SWITCH VOICE**. In Beatrice's window, click **MODEL** at the top and open `beatrice_paraphernalia_jvs.toml`, in the `beatrice_paraphernalia_jvs` folder that came with Beatrice. Pick a voice under **VOICE**. Close the window with **Alt+F4**. Your choice is saved.
-3. Click **RUN**. The status turns **ACTIVE**.
-4. In the app where you want the changed voice, choose **CABLE Output (VB-Audio Virtual Cable)** as the microphone.
-5. Click **STOP** to turn it off.
+2. In the app where you want the changed voice, choose **CABLE Output (VB-Audio Virtual Cable)** as the microphone. You only need to do this once.
+3. Click **SWITCH VOICE**. In Beatrice's window, click **MODEL** at the top and open `beatrice_paraphernalia_jvs.toml`, in the `beatrice_paraphernalia_jvs` folder that came with Beatrice. Pick a voice under **VOICE**. Close the window with **Alt+F4**. Your choice is saved.
+4. Click **AUTO-SET MY PITCH**, click **OK**, and talk normally until the countdown ends. This sets Beatrice's Average Source Pitch to your voice's pitch and Pitch Shift to match the chosen voice, replacing their current values.
+5. Click **RUN**. The status turns **ACTIVE**, and the cable carries the changed voice. Click **STOP** (**INACTIVE**) to go back to your normal voice.
 
-Other Beatrice 2 models work the same way: in step 2, open the model's `.toml` file. Follow the terms of Beatrice and of the voice model you use.
+Keep Voice Changer X open while you use the cable. When it's closed, the cable is silent.
+
+**Keys.** Click **RUN/STOP KEY** or **PUSH-TO-TALK KEY**, then press a key or mouse button (**Esc** for no key). The run/stop key switches between ACTIVE and INACTIVE, like the button. The push-to-talk key makes it ACTIVE only while you hold it; when you let go, your normal voice comes through. Both work while another app is in front.
+
+Other Beatrice 2 models work the same way: in step 3, open the model's `.toml` file. Follow the terms of Beatrice and of the voice model you use.
 
 ## Build from source
 

@@ -5,7 +5,7 @@
 ; AppId stays the same forever, so new versions install over old ones.
 AppId={{1A9ADCF6-7D2D-4D1F-A459-D57F28A5FE31}
 AppName=Voice Changer X
-AppVersion=0.1.0
+AppVersion=0.2.0
 AppPublisher=XYRRU
 DefaultDirName={autopf}\Voice Changer X
 DisableProgramGroupPage=yes
@@ -21,6 +21,11 @@ WizardStyle=modern
 
 [Tasks]
 Name: desktopicon; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
+
+[InstallDelete]
+; On an update, clear the old version's files first, so none it no longer
+; uses are left behind
+Type: filesandordirs; Name: "{app}\_internal"
 
 [Files]
 Source: "dist\VoiceChangerX\*"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
